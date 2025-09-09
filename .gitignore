@@ -1,0 +1,69 @@
+# Ignore everything by default
+*
+
+# But include the folders we want
+!miracle-journey-mobile/
+!backend/
+!.gitignore
+!README.md
+
+# Include all files in the allowed directories
+!miracle-journey-mobile/**
+!backend/**
+
+# Ignore node_modules in both directories
+miracle-journey-mobile/node_modules/
+backend/node_modules/
+
+# Ignore environment files
+miracle-journey-mobile/.env
+backend/.env
+miracle-journey-mobile/.env.local
+backend/.env.local
+
+# Ignore build outputs
+miracle-journey-mobile/dist/
+miracle-journey-mobile/build/
+backend/dist/
+backend/build/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore Python cache
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/**/*.pyc
+
+# Ignore virtual environments
+backend/venv/
+backend/venv_*/
+backend/.venv/
+
+# Ignore SQLite databases (optional)
+backend/*.sqlite3
+backend/*.db
+
+# Ignore logs
+*.log
+backend/logs/
+miracle-journey-mobile/logs/
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore Expo/React Native specific files
+miracle-journey-mobile/.expo/
+miracle-journey-mobile/expo-env.d.ts
+miracle-journey-mobile/ios/Pods/
+miracle-journey-mobile/android/.gradle/
+miracle-journey-mobile/android/app/build/
+
+# Android signing keys
+miracle-journey-mobile/android/app/*.keystore
+miracle-journey-mobile/android/app/*.jks

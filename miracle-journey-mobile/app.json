@@ -1,0 +1,78 @@
+{
+  "expo": {
+    "name": "Miracle Journey",
+    "slug": "miracle-journey-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a2e"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.miraclejourney.app",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "config": {
+        "googleSignIn": {
+          "reservedClientId": "com.googleusercontent.apps.1068365773021-hs2t5u3emo7lt81ao0f752t6avprsamb"
+        }
+      },
+      "infoPlist": {
+        "CFBundleURLTypes": [
+          {
+            "CFBundleURLName": "com.miraclejourney.app",
+            "CFBundleURLSchemes": ["miraclejourney"]
+          }
+        ]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a1a2e"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.miraclejourney.app",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "category": ["BROWSABLE", "DEFAULT"],
+          "data": {
+            "scheme": "miraclejourney"
+          }
+        }
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single",
+      "inject": {
+        "html": "<link rel=\"stylesheet\" href=\"./web-responsive.css\">"
+      }
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#667eea",
+          "sounds": ["./assets/notification-sound.wav"]
+        }
+      ],
+      "expo-web-browser",
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosClientId": "${EXPO_PUBLIC_GOOGLE_OAUTH_IOS_CLIENT_ID}",
+          "iosUrlScheme": "${EXPO_PUBLIC_GOOGLE_OAUTH_IOS_URL_SCHEME}"
+        }
+      ]
+    ],
+    "scheme": "miraclejourney"
+  }
+}

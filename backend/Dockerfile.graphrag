@@ -1,0 +1,36 @@
+FROM python:3.11-slim
+
+# Set working directory
+WORKDIR /app
+
+# Install system dependencies
+RUN apt-get update && apt-get install -y \
+    gcc \
+    g++ \
+    git \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install Python dependencies
+COPY requirements.graphrag.txt .
+RUN pip install --no-cache-dir -r requirements.graphrag.txt
+
+# Install GraphRAG
+RUN pip install graphrag
+
+# Create necessary directories
+RUN mkdir -p /app/data /app/output /app/cache /app/prompts
+
+# Copy GraphRAG configuration and scripts
+COPY astrology/mytreya_graphrag_config.py .
+COPY astrology/mytreya_weaviate.py .
+
+# Copy entrypoint script
+COPY scripts/graphrag_entrypoint.sh .
+RUN chmod +x graphrag_entrypoint.sh
+
+# Set environment variables
+ENV PYTHONPATH=/app
+ENV GRAPHRAG_ROOT=/app
+
+ENTRYPOINT ["./graphrag_entrypoint.sh"]

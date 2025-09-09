@@ -1,0 +1,108 @@
+[
+  {
+    "name": "New York",
+    "admin1": "NY",
+    "country": "USA",
+    "lat": 40.7128,
+    "lon": -74.006
+  },
+  {
+    "name": "Los Angeles",
+    "admin1": "CA",
+    "country": "USA",
+    "lat": 34.0522,
+    "lon": -118.2437
+  },
+  { "name": "London", "country": "UK", "lat": 51.5074, "lon": -0.1278 },
+  { "name": "Paris", "country": "France", "lat": 48.8566, "lon": 2.3522 },
+  { "name": "Tokyo", "country": "Japan", "lat": 35.6762, "lon": 139.6503 },
+  {
+    "name": "Mumbai",
+    "admin1": "Maharashtra",
+    "country": "India",
+    "lat": 19.076,
+    "lon": 72.8777
+  },
+  { "name": "Delhi", "country": "India", "lat": 28.6139, "lon": 77.209 },
+  {
+    "name": "Sydney",
+    "admin1": "NSW",
+    "country": "Australia",
+    "lat": -33.8688,
+    "lon": 151.2093
+  },
+  {
+    "name": "Toronto",
+    "admin1": "ON",
+    "country": "Canada",
+    "lat": 43.6532,
+    "lon": -79.3832
+  },
+  { "name": "Berlin", "country": "Germany", "lat": 52.52, "lon": 13.405 },
+  {
+    "name": "Chicago",
+    "admin1": "IL",
+    "country": "USA",
+    "lat": 41.8781,
+    "lon": -87.6298
+  },
+  {
+    "name": "Chennai",
+    "admin1": "Tamil Nadu",
+    "country": "India",
+    "lat": 13.0827,
+    "lon": 80.2707
+  },
+  {
+    "name": "Charlotte",
+    "admin1": "NC",
+    "country": "USA",
+    "lat": 35.2271,
+    "lon": -80.8431
+  },
+  {
+    "name": "Chengdu",
+    "admin1": "Sichuan",
+    "country": "China",
+    "lat": 30.5728,
+    "lon": 104.0668
+  },
+  {
+    "name": "Chandigarh",
+    "country": "India",
+    "lat": 30.7333,
+    "lon": 76.7794
+  },
+  {
+    "name": "Cologne",
+    "admin1": "North Rhine-Westphalia",
+    "country": "Germany",
+    "lat": 50.9375,
+    "lon": 6.9603
+  },
+  {
+    "name": "Cairo",
+    "country": "Egypt",
+    "lat": 30.0444,
+    "lon": 31.2357
+  },
+  {
+    "name": "Copenhagen",
+    "country": "Denmark",
+    "lat": 55.6761,
+    "lon": 12.5683
+  },
+  {
+    "name": "Vancouver",
+    "admin1": "BC",
+    "country": "Canada",
+    "lat": 49.2827,
+    "lon": -123.1207
+  },
+  {
+    "name": "Singapore",
+    "country": "Singapore",
+    "lat": 1.3521,
+    "lon": 103.8198
+  }
+]
